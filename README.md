@@ -1,5 +1,7 @@
 # HeriVault demo
 
+Live demo: https://herivault-demo.vercel.app/
+
 A small, working prototype of the HeriVault dashboard. It shows how an architect can spot a wrong material on an old building and choose a replacement, with the cost updating straight away.
 
 Built as a concept project. All materials, prices, and names are sample data.
